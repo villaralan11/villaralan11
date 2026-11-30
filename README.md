@@ -245,16 +245,16 @@ Sitios **rápidos, claros y listos para vender**: una sola página bien contada,
   <img src="https://img.shields.io/badge/Pull_Shark-Desbloqueado-1f6feb?style=for-the-badge" alt="Pull Shark"/>
   <img src="https://img.shields.io/badge/YOLO-Desbloqueado-8957e5?style=for-the-badge" alt="YOLO"/>
   <img src="https://img.shields.io/badge/Quickdraw-Desbloqueado-f0b429?style=for-the-badge" alt="Quickdraw"/>
-  <img src="https://img.shields.io/badge/Galaxy_Brain-Desbloqueado-238636?style=for-the-badge" alt="Galaxy Brain"/>
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Galaxy_Brain-En_progreso-30363d?style=for-the-badge" alt="Galaxy Brain"/>
   <img src="https://img.shields.io/badge/Pair_Extraordinaire-En_progreso-30363d?style=for-the-badge" alt="Pair Extraordinaire"/>
   <img src="https://img.shields.io/badge/Starstruck-En_progreso-30363d?style=for-the-badge" alt="Starstruck"/>
   <img src="https://img.shields.io/badge/Public_Sponsor-En_progreso-30363d?style=for-the-badge" alt="Public Sponsor"/>
 </p>
 
-<sub>Los logros se desbloquean con acciones reales: PRs fusionados, issues cerrados, respuestas aceptadas y colaboración. El laboratorio de práctica está en <a href="https://github.com/villaralan11/achievements-lab">achievements-lab</a>.</sub>
+<sub>Tres logros desbloqueados con acciones verificables: un pull request fusionado, uno fusionado sin revisión y un issue cerrado en menos de cinco minutos. El laboratorio de práctica está en <a href="https://github.com/villaralan11/achievements-lab">achievements-lab</a>.</sub>
 
 ## 08 — Contribuciones
 
