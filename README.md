@@ -278,6 +278,28 @@ Sitios **rápidos, claros y listos para vender**: una sola página bien contada,
 
 ---
 
+## 💼 Lo que puedo hacer por tu negocio
+
+<table align="center">
+  <tr>
+    <td width="33%" valign="top">
+      <b>🌐 Página web que vende</b><br/><br/>
+      <sub>Una sola página bien contada: propuesta de valor, servicios, prueba social y llamada a la acción. Rápida, responsive y lista para Google.</sub><br/><br/>
+      <sub><b>Desde idea a publicación</b></sub>
+    </td>
+    <td width="33%" valign="top">
+      <b>⚙️ Automatización</b><br/><br/>
+      <sub>Scripts en Python que quitan trabajo repetitivo: reportes, respaldos, integraciones con APIs, hojas de cálculo y bots de atención.</sub><br/><br/>
+      <sub><b>Menos clics, menos errores</b></sub>
+    </td>
+    <td width="33%" valign="top">
+      <b>🔌 Prototipos IoT</b><br/><br/>
+      <sub>ESP32, sensores y visión artificial para convertir una idea física en un prototipo funcional con panel web y documentación.</sub><br/><br/>
+      <sub><b>De la idea al prototipo</b></sub>
+    </td>
+  </tr>
+</table>
+
 ## 📬 Hablemos
 
 <p align="center">
