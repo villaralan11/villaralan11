@@ -167,12 +167,18 @@
 
 ---
 
-## Agencia — Páginas Web para Negocios
+## Malphine Project — Agencia de Páginas Web
 
 Diseño y desarrollo **páginas web estáticas y rápidas** para negocios locales (taquerías, restaurantes, servicios, etc.). Sitios listos para Vercel/Netlify/GitHub Pages, con WhatsApp integrado, SEO básico y mantenimiento sencillo.
 
+- **Sitio principal:** [Malphine Project](https://malphine-project.vercel.app) · [Repo](https://github.com/villaralan11/malphine-project)
+- **Demos publicadas:**
+  - [Agencia de viajes](https://malphine-demo-mododeviaje.vercel.app)
+  - [Laboratorio educativo](https://malphine-demo-cecyt.vercel.app)
+  - [Marketplace de servicios](https://malphine-demo-limpiamx.vercel.app)
+  - [Negocio de comida](https://malphine-demo-tacos.vercel.app)
 - **Portafolio de ejemplo:** [Tacos El Compadre](https://tacos-el-compadre.vercel.app) · [Repo](https://github.com/villaralan11/tacos-el-compadre)
-- **Contacto / cotizaciones:** [Facebook — Agencia](https://www.facebook.com/profile.php?id=61596500398490)
+- **Contacto / cotizaciones:** [WhatsApp](https://wa.me/525660490358) · [Correo](mailto:villaralan11@gmail.com) · [Facebook — Agencia](https://www.facebook.com/malphineproject/)
 
 ---
 
