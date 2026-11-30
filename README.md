@@ -26,6 +26,7 @@
 </div>
 
 - **Currently building:** [CECyT-3-Lab](https://github.com/villaralan11/CECyT-3-Lab) — Interactive virtual lab for Physics, Chemistry & English (Next.js 16, React 19, TypeScript, Tailwind 4)
+- **Agency:** [Malphine Project](https://malphine-project.vercel.app) — Static, fast websites for local businesses with WhatsApp, SEO and simple maintenance · [Repo](https://github.com/villaralan11/malphine-project)
 - **IoT & AI:** [SCARI](https://github.com/villaralan11/scari) — Smart waste-sorting bin with ESP32 + Groq AI vision
 - **Automation enthusiast:** [trading-bot](https://github.com/villaralan11/trading-bot) — Disciplined DCA bot for Binance with 11 failed strategy attempts documented
 - **Learning:** Advanced TypeScript patterns, System Design, Rust basics
