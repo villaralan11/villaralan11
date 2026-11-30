@@ -139,6 +139,24 @@
 
 ---
 
+## GitHub Trophies & Metrics
+
+<div align="center">
+
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=villaralan11&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=2&column=4)
+
+![Followers](https://img.shields.io/github/followers/villaralan11?style=for-the-badge&logo=github&label=Followers)
+![Stars](https://img.shields.io/github/stars/villaralan11?style=for-the-badge&logo=github&label=Stars)
+![Commits](https://img.shields.io/badge/Commits-Active-38BDF8?style=for-the-badge&logo=git&logoColor=white)
+![Public Repos](https://img.shields.io/badge/Public_Repos-13+-000?style=for-the-badge&logo=github)
+![Profile Views](https://komarev.com/ghpvc/?username=villaralan11&style=for-the-badge&color=38BDF8&label=Profile+Views)
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=villaralan11&theme=tokyo-night&hide_border=true&area=true)
+
+</div>
+
+---
+
 ## Contribution Graph
 
 <div align="center">
