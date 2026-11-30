@@ -159,6 +159,21 @@
 
 ---
 
+## Highlighted Repositories
+
+<div align="center">
+
+[![Malphine Project](https://github-readme-stats.vercel.app/api/pin/?username=villaralan11&repo=malphine-project&theme=tokyonight&hide_border=true)](https://github.com/villaralan11/malphine-project)
+[![CECyT-3-Lab](https://github-readme-stats.vercel.app/api/pin/?username=villaralan11&repo=CECyT-3-Lab&theme=tokyonight&hide_border=true)](https://github.com/villaralan11/CECyT-3-Lab)
+[![LimpiaMX](https://github-readme-stats.vercel.app/api/pin/?username=villaralan11&repo=limpiamx&theme=tokyonight&hide_border=true)](https://github.com/villaralan11/limpiamx)
+[![SCARI](https://github-readme-stats.vercel.app/api/pin/?username=villaralan11&repo=scari&theme=tokyonight&hide_border=true)](https://github.com/villaralan11/scari)
+[![Tacos El Compadre](https://github-readme-stats.vercel.app/api/pin/?username=villaralan11&repo=tacos-el-compadre&theme=tokyonight&hide_border=true)](https://github.com/villaralan11/tacos-el-compadre)
+[![Trading Bot](https://github-readme-stats.vercel.app/api/pin/?username=villaralan11&repo=trading-bot&theme=tokyonight&hide_border=true)](https://github.com/villaralan11/trading-bot)
+
+</div>
+
+---
+
 ## Contribution Graph
 
 <div align="center">
