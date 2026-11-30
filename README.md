@@ -24,15 +24,15 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="34%">
+    <td align="center" width="42%">
       <b>FORMACIÓN</b><br/>
       <sub>CECyT No. 3 "Estanislao Ramírez Ruiz"<br/>Instituto Politécnico Nacional</sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="30%">
       <b>ENFOQUE</b><br/>
       <sub>Fullstack · Python Automation<br/>IoT · IA aplicada</sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="28%">
       <b>UBICACIÓN</b><br/>
       <sub>Estado de México, México<br/>Remoto · Híbrido</sub>
     </td>
