@@ -20,39 +20,39 @@
   <img src="https://img.shields.io/github/stars/villaralan11?style=for-the-badge&color=0b1220&labelColor=0b1220&label=ESTRELLAS" alt="Stars"/>
 </p>
 
----
+## 01 — Perfil
 
 <table align="center">
   <tr>
-    <td align="center" width="33%">
-      <b>🎓 Formación</b><br/>
+    <td align="center" width="34%">
+      <b>FORMACIÓN</b><br/>
       <sub>CECyT No. 3 "Estanislao Ramírez Ruiz"<br/>Instituto Politécnico Nacional</sub>
     </td>
     <td align="center" width="33%">
-      <b>🧩 Enfoque</b><br/>
+      <b>ENFOQUE</b><br/>
       <sub>Fullstack · Python Automation<br/>IoT · IA aplicada</sub>
     </td>
     <td align="center" width="33%">
-      <b>📍 Ubicación</b><br/>
+      <b>UBICACIÓN</b><br/>
       <sub>Estado de México, México<br/>Remoto · Híbrido</sub>
     </td>
   </tr>
 </table>
 
-## 🧭 Ahora mismo
+## 02 — Trabajo actual
 
-- 🚀 Construyendo **[CECyT-3-Lab](https://github.com/villaralan11/CECyT-3-Lab)** — laboratorio virtual de Física, Química e Inglés con pedagogía de falla productiva.
-- 💼 Dirigiendo **[Malphine Project](https://malphine-project.vercel.app)** — estudio de diseño y desarrollo web para negocios locales.
-- 🤖 Iterando **[SCARI](https://github.com/villaralan11/scari)** — contenedor inteligente que clasifica residuos con visión artificial (ESP32-S3 + Groq).
-- 📈 Documentando **[trading-bot](https://github.com/villaralan11/trading-bot)** — 11 estrategias probadas y descartadas con evidencia.
-- 📚 Aprendiendo patrones avanzados de TypeScript, diseño de sistemas y Rust.
-- 🤝 Abierto a prácticas, proyectos freelance y colaboración open source.
+| Área | Detalle |
+|:---|:---|
+| **Desarrollo** | [CECyT-3-Lab](https://github.com/villaralan11/CECyT-3-Lab) — laboratorio virtual de Física, Química e Inglés con pedagogía de falla productiva. |
+| **Agencia** | [Malphine Project](https://malphine-project.vercel.app) — diseño y desarrollo web para negocios locales. |
+| **IoT e IA** | [SCARI](https://github.com/villaralan11/scari) — contenedor inteligente que clasifica residuos con visión artificial (ESP32-S3 + Groq). |
+| **Automatización** | [trading-bot](https://github.com/villaralan11/trading-bot) — 11 estrategias probadas y descartadas con evidencia documentada. |
+| **Aprendizaje** | Patrones avanzados de TypeScript, diseño de sistemas y fundamentos de Rust. |
+| **Disponibilidad** | Prácticas profesionales, proyectos freelance y colaboración open source. |
 
-> **Filosofía:** fallar productivamente → aprender sistemáticamente → construir con confiabilidad.
+> **Método de trabajo:** fallar productivamente, aprender sistemáticamente y construir con confiabilidad.
 
----
-
-## 🍎 Malphine Project
+## 03 — Malphine Project
 
 <a href="https://malphine-project.vercel.app">
   <img src="https://raw.githubusercontent.com/villaralan11/villaralan11/main/assets/demos/malphine.jpg" alt="Malphine Project — sitio principal" width="100%"/>
@@ -106,9 +106,7 @@ Sitios **rápidos, claros y listos para vender**: una sola página bien contada,
   <a href="https://malphine-project.vercel.app"><img src="https://img.shields.io/badge/Producción-malphine--project.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Producción"></a>
 </p>
 
----
-
-## 🛠 Stack
+## 04 — Stack
 
 <table align="center">
   <tr>
@@ -172,9 +170,7 @@ Sitios **rápidos, claros y listos para vender**: una sola página bien contada,
   </tr>
 </table>
 
----
-
-## 🚀 Proyectos destacados
+## 05 — Proyectos destacados
 
 | Proyecto | Qué resuelve | Stack | Estado |
 |:---|:---|:---|:---|
@@ -187,7 +183,7 @@ Sitios **rápidos, claros y listos para vender**: una sola página bien contada,
 | **[iOS Rosemary](https://github.com/villaralan11/iOS-Rosemary)** | Launcher estilo iOS para Android con SpringBoard y Dynamic Island | `Kotlin` `Compose` | **En curso** |
 
 <details>
-<summary><b>🔍 SCARI — cómo funciona</b></summary>
+<summary><b>SCARI — cómo funciona</b></summary>
 
 <br/>
 
@@ -203,7 +199,7 @@ Sitios **rápidos, claros y listos para vender**: una sola página bien contada,
 </details>
 
 <details>
-<summary><b>🧪 CECyT-3-Lab — decisiones de producto</b></summary>
+<summary><b>CECyT-3-Lab — decisiones de producto</b></summary>
 
 <br/>
 
@@ -216,7 +212,7 @@ Sitios **rápidos, claros y listos para vender**: una sola página bien contada,
 </details>
 
 <details>
-<summary><b>📉 Trading Bot — lo que aprendí perdiendo</b></summary>
+<summary><b>Trading Bot — lo que aprendí perdiendo</b></summary>
 
 <br/>
 
@@ -227,9 +223,7 @@ Sitios **rápidos, claros y listos para vender**: una sola página bien contada,
 
 </details>
 
----
-
-## 📊 GitHub en números
+## 06 — GitHub en números
 
 <p align="center">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=villaralan11&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=7DD3FC&icon_color=818CF8&text_color=CBD5E1" alt="Estadísticas de GitHub"/>
@@ -245,28 +239,24 @@ Sitios **rápidos, claros y listos para vender**: una sola página bien contada,
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=villaralan11&theme=github_dark" alt="Resumen de actividad" width="100%"/>
 </p>
 
----
-
-## 🏅 Logros de GitHub
+## 07 — Logros de GitHub
 
 <p align="center">
-  <img src="https://img.shields.io/badge/🦈_Pull_Shark-desbloqueado-1f6feb?style=for-the-badge" alt="Pull Shark"/>
-  <img src="https://img.shields.io/badge/🎯_YOLO-desbloqueado-8957e5?style=for-the-badge" alt="YOLO"/>
-  <img src="https://img.shields.io/badge/⚡_Quickdraw-desbloqueado-f0b429?style=for-the-badge" alt="Quickdraw"/>
-  <img src="https://img.shields.io/badge/🧠_Galaxy_Brain-desbloqueado-238636?style=for-the-badge" alt="Galaxy Brain"/>
+  <img src="https://img.shields.io/badge/Pull_Shark-Desbloqueado-1f6feb?style=for-the-badge" alt="Pull Shark"/>
+  <img src="https://img.shields.io/badge/YOLO-Desbloqueado-8957e5?style=for-the-badge" alt="YOLO"/>
+  <img src="https://img.shields.io/badge/Quickdraw-Desbloqueado-f0b429?style=for-the-badge" alt="Quickdraw"/>
+  <img src="https://img.shields.io/badge/Galaxy_Brain-Desbloqueado-238636?style=for-the-badge" alt="Galaxy Brain"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/🤝_Pair_Extraordinaire-en_progreso-30363d?style=for-the-badge" alt="Pair Extraordinaire"/>
-  <img src="https://img.shields.io/badge/⭐_Starstruck-en_progreso-30363d?style=for-the-badge" alt="Starstruck"/>
-  <img src="https://img.shields.io/badge/💜_Public_Sponsor-en_progreso-30363d?style=for-the-badge" alt="Public Sponsor"/>
+  <img src="https://img.shields.io/badge/Pair_Extraordinaire-En_progreso-30363d?style=for-the-badge" alt="Pair Extraordinaire"/>
+  <img src="https://img.shields.io/badge/Starstruck-En_progreso-30363d?style=for-the-badge" alt="Starstruck"/>
+  <img src="https://img.shields.io/badge/Public_Sponsor-En_progreso-30363d?style=for-the-badge" alt="Public Sponsor"/>
 </p>
 
 <sub>Los logros se desbloquean con acciones reales: PRs fusionados, issues cerrados, respuestas aceptadas y colaboración. El laboratorio de práctica está en <a href="https://github.com/villaralan11/achievements-lab">achievements-lab</a>.</sub>
 
----
-
-## 🐍 Contribuciones
+## 08 — Contribuciones
 
 <p align="center">
   <picture>
@@ -276,33 +266,29 @@ Sitios **rápidos, claros y listos para vender**: una sola página bien contada,
   </picture>
 </p>
 
----
-
-## 💼 Lo que puedo hacer por tu negocio
+## 09 — Servicios
 
 <table align="center">
   <tr>
     <td width="33%" valign="top">
-      <b>🌐 Página web que vende</b><br/><br/>
-      <sub>Una sola página bien contada: propuesta de valor, servicios, prueba social y llamada a la acción. Rápida, responsive y lista para Google.</sub><br/><br/>
-      <sub><b>Desde idea a publicación</b></sub>
+      <b>Página web para negocios</b><br/><br/>
+      <sub>Una sola página bien contada: propuesta de valor, servicios, prueba social y llamada a la acción. Rápida, responsive y preparada para buscadores.</sub><br/><br/>
+      <sub><b>De la idea a la publicación</b></sub>
     </td>
     <td width="33%" valign="top">
-      <b>⚙️ Automatización</b><br/><br/>
-      <sub>Scripts en Python que quitan trabajo repetitivo: reportes, respaldos, integraciones con APIs, hojas de cálculo y bots de atención.</sub><br/><br/>
+      <b>Automatización con Python</b><br/><br/>
+      <sub>Scripts que eliminan trabajo repetitivo: reportes, respaldos, integraciones con APIs, hojas de cálculo y atención automatizada.</sub><br/><br/>
       <sub><b>Menos clics, menos errores</b></sub>
     </td>
     <td width="33%" valign="top">
-      <b>🔌 Prototipos IoT</b><br/><br/>
+      <b>Prototipos IoT</b><br/><br/>
       <sub>ESP32, sensores y visión artificial para convertir una idea física en un prototipo funcional con panel web y documentación.</sub><br/><br/>
       <sub><b>De la idea al prototipo</b></sub>
     </td>
   </tr>
 </table>
 
----
-
-## 📬 Hablemos
+## 10 — Contacto
 
 <p align="center">
   ¿Necesitas un sitio web para tu negocio, una automatización o un prototipo IoT?<br/>
@@ -319,4 +305,4 @@ Sitios **rápidos, claros y listos para vender**: una sola página bien contada,
   <i>"El código se lee más de lo que se escribe. Hazlo legible, testeable y honesto."</i>
 </p>
 
-<sub>Perfil construido a mano: SVG propio para el banner, capturas reales de los proyectos y tarjetas generadas con <code>github-readme-stats</code> y <code>github-profile-summary-cards</code>. La animación de la serpiente se regenera a diario con GitHub Actions.</sub>
+<sub>Perfil construido a mano: SVG propio para el banner, capturas reales de los proyectos y tarjetas generadas con <code>github-readme-stats</code> y <code>github-profile-summary-cards</code>. La animación de contribuciones se regenera a diario con GitHub Actions.</sub>
