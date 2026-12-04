@@ -203,6 +203,7 @@ Sitios **rápidos, claros y listos para vender**: una sola página bien contada,
 | Proyecto | Qué resuelve | Stack | Estado |
 |:---|:---|:---|:---|
 | **[Malphine Lab](https://github.com/villaralan11/malphine-lab)** | Estudio de páginas web: sitio v3 con hero inmersivo, video ambiental, tilt 3D, FAQ acordeón, formulario glass | `HTML` `CSS` `JS` `Vercel` | **Live** ↗ |
+| **[Estudia AI](https://github.com/villaralan11/estudia-ai)** | App tipo NotebookLM: RAG con pgvector, cuestionarios con IA, auth y RLS en Supabase | `React` `Express` `Supabase` `NVIDIA NIM` | **Live** ↗ |
 | **[Café Origen](https://github.com/villaralan11/cafe-origen)** | Landing de cafetería artesanal: hero parallax, menú 6 items, galería, testimonios, mapa | `HTML` `CSS` `JS` | **Live** ↗ |
 | **[Dental Sonrisa](https://github.com/villaralan11/dental-sonrisa)** | Clínica dental: carrusel antes/después, formulario validado, FAQ, mapa, WhatsApp float | `HTML` `CSS` `JS` | **Live** ↗ |
 | **[AutoPro Service](https://github.com/villaralan11/autopro-service)** | Taller mecánico: 8 servicios, timeline 4 pasos, tabla horarios, cotización 7 campos | `HTML` `CSS` `JS` | **Live** ↗ |
