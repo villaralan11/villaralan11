@@ -75,7 +75,7 @@ Sitios **rápidos, claros y listos para vender**: una sola página bien contada,
         <img src="https://raw.githubusercontent.com/villaralan11/cafe-origen/master/preview-main.jpg" alt="Café Origen — Cafetería artesanal" width="100%"/>
       </a>
       <br/><b>Café Origen</b><br/>
-      <sub>Cafetería artesanal · CDMX<br/>HTML · CSS · JS<br/><a href="https://villaralan11.github.io/cafe-origen/">visitar ↗</a></sub>
+      <sub>Cafetería artesanal · Madrid<br/>HTML · CSS · JS<br/><a href="https://villaralan11.github.io/cafe-origen/">visitar ↗</a></sub>
     </td>
     <td width="25%" align="center" valign="top">
       <a href="https://villaralan11.github.io/dental-sonrisa/">
