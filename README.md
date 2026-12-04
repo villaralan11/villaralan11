@@ -1,17 +1,17 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/villaralan11/villaralan11/main/assets/banner.svg" alt="Alan Antonio Molina Villar — Fullstack Developer & Founder of Malphine Project" width="100%"/>
+  <img src="https://raw.githubusercontent.com/villaralan11/villaralan11/main/assets/banner.svg" alt="Alan Antonio Molina Villar — Fullstack Developer & Founder of Malphine Lab" width="100%"/>
 </div>
 
 <p align="center">
-  <a href="https://malphine-project.vercel.app"><img src="https://img.shields.io/badge/Sitio-Malphine_Project-0b1220?style=for-the-badge&logo=vercel&logoColor=white" alt="Sitio"></a>
+  <a href="https://malphine-lab.vercel.app"><img src="https://img.shields.io/badge/Sitio-Malphine_Lab-0b1220?style=for-the-badge&logo=vercel&logoColor=white" alt="Sitio"></a>
   <a href="https://wa.me/525660490358"><img src="https://img.shields.io/badge/WhatsApp-Cotizar-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
   <a href="mailto:villaralan11@gmail.com"><img src="https://img.shields.io/badge/Email-villaralan11@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://linkedin.com/in/alan-villar"><img src="https://img.shields.io/badge/LinkedIn-Alan_Villar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://www.facebook.com/malphineproject/"><img src="https://img.shields.io/badge/Facebook-Malphine_Project-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
+  <a href="https://www.facebook.com/malphinelab/"><img src="https://img.shields.io/badge/Facebook-Malphine_Lab-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=21&pause=1200&color=7DD3FC&center=true&vCenter=true&width=720&lines=Sitios+web+que+convierten+visitas+en+clientes;Fullstack+%C2%B7+Next.js+%C2%B7+React+%C2%B7+TypeScript;Python+automation+%C2%B7+IoT+%C2%B7+IA;Fundador+de+Malphine+Project" alt="Typing"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=21&pause=1200&color=7DD3FC&center=true&vCenter=true&width=720&lines=Sitios+web+que+convierten+visitas+en+clientes;Fullstack+%C2%B7+Next.js+%C2%B7+React+%C2%B7+TypeScript;Python+automation+%C2%B7+IoT+%C2%B7+IA;Fundador+de+Malphine+Lab" alt="Typing"/>
 </p>
 
 <p align="center">
@@ -44,7 +44,7 @@
 | Área | Detalle |
 |:---|:---|
 | **Desarrollo** | [CECyT-3-Lab](https://github.com/villaralan11/CECyT-3-Lab) — laboratorio virtual de Física, Química e Inglés con pedagogía de falla productiva. |
-| **Agencia** | [Malphine Project](https://malphine-project.vercel.app) — diseño y desarrollo web para negocios locales. |
+| **Agencia** | [Malphine Lab](https://malphine-lab.vercel.app) — diseño y desarrollo web para negocios locales. |
 | **IoT e IA** | [SCARI](https://github.com/villaralan11/scari) — contenedor inteligente que clasifica residuos con visión artificial (ESP32-S3 + Groq). |
 | **Automatización** | [trading-bot](https://github.com/villaralan11/trading-bot) — 11 estrategias probadas y descartadas con evidencia documentada. |
 | **Aprendizaje** | Patrones avanzados de TypeScript, diseño de sistemas y fundamentos de Rust. |
@@ -52,21 +52,61 @@
 
 > **Método de trabajo:** fallar productivamente, aprender sistemáticamente y construir con confiabilidad.
 
-## 03 — Malphine Project
+## 03 — Malphine Lab (Agencia Web)
 
-<a href="https://malphine-project.vercel.app">
-  <img src="https://raw.githubusercontent.com/villaralan11/villaralan11/main/assets/demos/malphine.jpg" alt="Malphine Project — sitio principal" width="100%"/>
+<a href="https://malphine-lab.vercel.app">
+  <img src="https://raw.githubusercontent.com/villaralan11/villaralan11/main/assets/demos/malphine.jpg" alt="Malphine Lab — sitio principal" width="100%"/>
 </a>
 
 <p align="center">
-  <a href="https://malphine-project.vercel.app"><b>malphine-project.vercel.app</b></a> ·
-  <a href="https://github.com/villaralan11/malphine-project">código</a> ·
+  <a href="https://malphine-lab.vercel.app"><b>malphine-lab.vercel.app</b></a> ·
+  <a href="https://github.com/villaralan11/malphine-lab">código</a> ·
   <a href="https://wa.me/525660490358">cotizar</a>
 </p>
 
 Sitios **rápidos, claros y listos para vender**: una sola página bien contada, formulario de cotización, WhatsApp directo, SEO técnico y despliegue en Vercel. Sin plantillas pesadas ni dependencias innecesarias.
 
-### Proyectos publicados
+### Proyectos de clientes publicados
+
+<table align="center">
+  <tr>
+    <td width="25%" align="center" valign="top">
+      <a href="https://villaralan11.github.io/cafe-origen/">
+        <img src="https://raw.githubusercontent.com/villaralan11/cafe-origen/master/preview-main.jpg" alt="Café Origen — Cafetería artesanal" width="100%"/>
+      </a>
+      <br/><b>Café Origen</b><br/>
+      <sub>Cafetería artesanal · CDMX<br/>HTML · CSS · JS<br/><a href="https://villaralan11.github.io/cafe-origen/">visitar ↗</a></sub>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <a href="https://villaralan11.github.io/dental-sonrisa/">
+        <img src="https://raw.githubusercontent.com/villaralan11/dental-sonrisa/master/preview-main.jpg" alt="Dental Sonrisa — Clínica dental" width="100%"/>
+      </a>
+      <br/><b>Dental Sonrisa</b><br/>
+      <sub>Clínica dental · CDMX<br/>HTML · CSS · JS<br/><a href="https://villaralan11.github.io/dental-sonrisa/">visitar ↗</a></sub>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <a href="https://villaralan11.github.io/autopro-service/">
+        <img src="https://raw.githubusercontent.com/villaralan11/autopro-service/master/preview-main.jpg" alt="AutoPro Service — Taller mecánico" width="100%"/>
+      </a>
+      <br/><b>AutoPro Service</b><br/>
+      <sub>Taller mecánico · CDMX<br/>HTML · CSS · JS<br/><a href="https://villaralan11.github.io/autopro-service/">visitar ↗</a></sub>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <a href="https://malphine-lab.vercel.app">
+        <img src="https://raw.githubusercontent.com/villaralan11/malphine-lab/main/previews/desktop-hero.png" alt="Malphine Lab — Estudio web" width="100%"/>
+      </a>
+      <br/><b>Malphine Lab</b><br/>
+      <sub>Estudio web · Portfolio<br/>HTML · CSS · JS · Video<br/><a href="https://malphine-lab.vercel.app">visitar ↗</a></sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://github.com/villaralan11/malphine-lab"><img src="https://img.shields.io/badge/Repositorio-malphine--lab-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositorio"/></a>
+  <a href="https://malphine-lab.vercel.app"><img src="https://img.shields.io/badge/Producción-malphine--lab.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Producción"/></a>
+</p>
+
+### Proyectos previos de Malphine Project
 
 <table align="center">
   <tr>
@@ -75,29 +115,24 @@ Sitios **rápidos, claros y listos para vender**: una sola página bien contada,
         <img src="https://raw.githubusercontent.com/villaralan11/villaralan11/main/assets/demos/limpiamx.jpg" alt="LimpiaMX — marketplace de servicios de limpieza" width="100%"/>
       </a>
       <br/><b>LimpiaMX</b><br/>
-      <sub>Marketplace · Servicios<br/>Next.js · TypeScript · Firebase<br/><a href="https://limpiamx.vercel.app">visitar proyecto ↗</a></sub>
+      <sub>Marketplace · Servicios<br/>Next.js · TypeScript · Firebase<br/><a href="https://limpiamx.vercel.app">visitar ↗</a></sub>
     </td>
     <td width="33%" align="center" valign="top">
       <a href="https://cecyt3-lab.vercel.app">
         <img src="https://raw.githubusercontent.com/villaralan11/villaralan11/main/assets/demos/cecyt.jpg" alt="CECyT 3 Lab — laboratorio virtual" width="100%"/>
       </a>
       <br/><b>CECyT 3 Lab</b><br/>
-      <sub>Educación · Plataforma interactiva<br/>Next.js · TypeScript · Educación<br/><a href="https://cecyt3-lab.vercel.app">visitar proyecto ↗</a></sub>
+      <sub>Educación · Plataforma interactiva<br/>Next.js · TypeScript · Educación<br/><a href="https://cecyt3-lab.vercel.app">visitar ↗</a></sub>
     </td>
     <td width="33%" align="center" valign="top">
       <a href="https://tacos-el-compadre.vercel.app">
         <img src="https://raw.githubusercontent.com/villaralan11/villaralan11/main/assets/demos/tacos.jpg" alt="Tacos El Compadre — sitio para negocio local" width="100%"/>
       </a>
       <br/><b>Tacos El Compadre</b><br/>
-      <sub>Negocio local · Sitio informativo<br/>HTML · CSS · JavaScript<br/><a href="https://tacos-el-compadre.vercel.app">visitar proyecto ↗</a></sub>
+      <sub>Negocio local · Sitio informativo<br/>HTML · CSS · JavaScript<br/><a href="https://tacos-el-compadre.vercel.app">visitar ↗</a></sub>
     </td>
   </tr>
 </table>
-
-<p align="center">
-  <a href="https://github.com/villaralan11/malphine-project"><img src="https://img.shields.io/badge/Repositorio-malphine--project-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositorio"/></a>
-  <a href="https://malphine-project.vercel.app"><img src="https://img.shields.io/badge/Producción-malphine--project.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Producción"/></a>
-</p>
 
 ## 04 — Stack
 
@@ -163,15 +198,17 @@ Sitios **rápidos, claros y listos para vender**: una sola página bien contada,
   </tr>
 </table>
 
-## 05 — Proyectos destacados
+## 05 — Proyectos destacados (Open Source)
 
 | Proyecto | Qué resuelve | Stack | Estado |
 |:---|:---|:---|:---|
-| **[Malphine Project](https://github.com/villaralan11/malphine-project)** | Estudio de páginas web para negocios: sitio principal, demos y captación de clientes | `HTML` `CSS` `JS` `Vercel` | **Live** ↗ |
+| **[Malphine Lab](https://github.com/villaralan11/malphine-lab)** | Estudio de páginas web: sitio v3 con hero inmersivo, video ambiental, tilt 3D, FAQ acordeón, formulario glass | `HTML` `CSS` `JS` `Vercel` | **Live** ↗ |
+| **[Café Origen](https://github.com/villaralan11/cafe-origen)** | Landing de cafetería artesanal: hero parallax, menú 6 items, galería, testimonios, mapa | `HTML` `CSS` `JS` | **Live** ↗ |
+| **[Dental Sonrisa](https://github.com/villaralan11/dental-sonrisa)** | Clínica dental: carrusel antes/después, formulario validado, FAQ, mapa, WhatsApp float | `HTML` `CSS` `JS` | **Live** ↗ |
+| **[AutoPro Service](https://github.com/villaralan11/autopro-service)** | Taller mecánico: 8 servicios, timeline 4 pasos, tabla horarios, cotización 7 campos | `HTML` `CSS` `JS` | **Live** ↗ |
 | **[SCARI](https://github.com/villaralan11/scari)** | Contenedor que clasifica residuos con visión artificial y los separa solo | `ESP32-S3` `ESP32-CAM` `Groq` `C++` | **Completado** |
-| **[CECyT-3-Lab](https://github.com/villaralan11/CECyT-3-Lab)** | Laboratorio virtual de Física, Química e Inglés con falla productiva | `Next.js` `React` `TS` `Prisma` | **Live** ↗ |
+| **[CECyT-3-Lab](https://github.com/villaralan11/CECyT-3-Lab)** | Laboratorio virtual Física/Química/Inglés con falla productiva, 38 tests, WCAG AA | `Next.js` `React` `TS` `Prisma` | **Live** ↗ |
 | **[LimpiaMX](https://github.com/villaralan11/limpiamx)** | Marketplace de servicios de limpieza con perfiles y solicitudes | `Next.js` `TS` `Firebase` | **Live** ↗ |
-| **[Mi Portafolio](https://github.com/villaralan11/mi-portafolio)** | Portafolio personal de software, hardware e IoT | `HTML` `CSS` `JS` | **Live** ↗ |
 | **[Trading Bot](https://github.com/villaralan11/trading-bot)** | Bot DCA para Binance con 11 estrategias documentadas y descartadas | `Python` `CCXT` `Pandas` | **Testnet validado** |
 | **[iOS Rosemary](https://github.com/villaralan11/iOS-Rosemary)** | Launcher estilo iOS para Android con SpringBoard y Dynamic Island | `Kotlin` `Compose` | **En curso** |
 
@@ -291,7 +328,7 @@ Sitios **rápidos, claros y listos para vender**: una sola página bien contada,
 <p align="center">
   <a href="https://wa.me/525660490358"><img src="https://img.shields.io/badge/WhatsApp-+52_56_6049_0358-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
   <a href="mailto:villaralan11@gmail.com"><img src="https://img.shields.io/badge/Correo-villaralan11@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo"/></a>
-  <a href="https://malphine-project.vercel.app"><img src="https://img.shields.io/badge/Portafolio-Malphine_Project-0b1220?style=for-the-badge&logo=vercel&logoColor=white" alt="Portafolio"/></a>
+  <a href="https://malphine-lab.vercel.app"><img src="https://img.shields.io/badge/Portafolio-Malphine_Lab-0b1220?style=for-the-badge&logo=vercel&logoColor=white" alt="Portafolio"/></a>
 </p>
 
 <p align="center">
