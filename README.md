@@ -93,7 +93,7 @@ Sitios **rápidos, claros y listos para vender**: una sola página bien contada,
     </td>
     <td width="25%" align="center" valign="top">
       <a href="https://malphine-lab.vercel.app">
-        <img src="https://raw.githubusercontent.com/villaralan11/malphine-lab/main/previews/desktop-hero.png" alt="Malphine Lab — Estudio web" width="100%"/>
+        <img src="https://raw.githubusercontent.com/villaralan11/malphine-lab/master/previews/desktop-hero.png" alt="Malphine Lab — Estudio web" width="100%"/>
       </a>
       <br/><b>Malphine Lab</b><br/>
       <sub>Estudio web · Portfolio<br/>HTML · CSS · JS · Video<br/><a href="https://malphine-lab.vercel.app">visitar ↗</a></sub>
