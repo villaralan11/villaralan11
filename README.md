@@ -46,7 +46,7 @@
 | **Desarrollo** | [CECyT-3-Lab](https://github.com/villaralan11/CECyT-3-Lab) — laboratorio virtual de Física, Química e Inglés con pedagogía de falla productiva. |
 | **Agencia** | [Malphine Lab](https://malphine-lab.vercel.app) — diseño y desarrollo web para negocios locales. |
 | **IoT e IA** | [SCARI](https://github.com/villaralan11/scari) — contenedor inteligente que clasifica residuos con visión artificial (ESP32-S3 + Groq). |
-| **Automatización** | [trading-bot](https://github.com/villaralan11/trading-bot) — 11 estrategias probadas y descartadas con evidencia documentada. |
+| **Investigación** | Trading cuantitativo — 11 estrategias probadas y descartadas con evidencia documentada (proyecto privado en evolución). |
 | **Aprendizaje** | Patrones avanzados de TypeScript, diseño de sistemas y fundamentos de Rust. |
 | **Disponibilidad** | Prácticas profesionales, proyectos freelance y colaboración open source. |
 
@@ -209,7 +209,6 @@ Sitios **rápidos, claros y listos para vender**: una sola página bien contada,
 | **[SCARI](https://github.com/villaralan11/scari)** | Contenedor que clasifica residuos con visión artificial y los separa solo | `ESP32-S3` `ESP32-CAM` `Groq` `C++` | **Completado** |
 | **[CECyT-3-Lab](https://github.com/villaralan11/CECyT-3-Lab)** | Laboratorio virtual Física/Química/Inglés con falla productiva, 38 tests, WCAG AA | `Next.js` `React` `TS` `Prisma` | **Live** ↗ |
 | **[LimpiaMX](https://github.com/villaralan11/limpiamx)** | Marketplace de servicios de limpieza con perfiles y solicitudes | `Next.js` `TS` `Firebase` | **Live** ↗ |
-| **[Trading Bot](https://github.com/villaralan11/trading-bot)** | Bot DCA para Binance con 11 estrategias documentadas y descartadas | `Python` `CCXT` `Pandas` | **Testnet validado** |
 | **[iOS Rosemary](https://github.com/villaralan11/iOS-Rosemary)** | Launcher estilo iOS para Android con SpringBoard y Dynamic Island | `Kotlin` `Compose` | **En curso** |
 
 <details>
