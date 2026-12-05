@@ -71,32 +71,32 @@ Sitios **rápidos, claros y listos para vender**: una sola página bien contada,
 <table align="center">
   <tr>
     <td width="25%" align="center" valign="top">
-      <a href="https://villaralan11.github.io/cafe-origen/">
+      <a href="https://cafe-origen-nine.vercel.app">
         <img src="https://raw.githubusercontent.com/villaralan11/cafe-origen/master/preview-main.jpg" alt="Café Origen — Cafetería artesanal" width="100%"/>
       </a>
       <br/><b>Café Origen</b><br/>
-      <sub>Cafetería artesanal · Madrid<br/>HTML · CSS · JS<br/><a href="https://villaralan11.github.io/cafe-origen/">visitar ↗</a></sub>
+      <sub>Cafetería artesanal · Madrid<br/>HTML · CSS · JS<br/><a href="https://cafe-origen-nine.vercel.app">visitar ↗</a></sub>
     </td>
     <td width="25%" align="center" valign="top">
-      <a href="https://villaralan11.github.io/dental-sonrisa/">
+      <a href="https://dental-sonrisa.vercel.app">
         <img src="https://raw.githubusercontent.com/villaralan11/dental-sonrisa/master/preview-main.jpg" alt="Dental Sonrisa — Clínica dental" width="100%"/>
       </a>
       <br/><b>Dental Sonrisa</b><br/>
-      <sub>Clínica dental · CDMX<br/>HTML · CSS · JS<br/><a href="https://villaralan11.github.io/dental-sonrisa/">visitar ↗</a></sub>
+      <sub>Clínica dental · CDMX<br/>HTML · CSS · JS<br/><a href="https://dental-sonrisa.vercel.app">visitar ↗</a></sub>
     </td>
     <td width="25%" align="center" valign="top">
-      <a href="https://villaralan11.github.io/autopro-service/">
+      <a href="https://autopro-service-six.vercel.app">
         <img src="https://raw.githubusercontent.com/villaralan11/autopro-service/master/preview-main.jpg" alt="AutoPro Service — Taller mecánico" width="100%"/>
       </a>
       <br/><b>AutoPro Service</b><br/>
-      <sub>Taller mecánico · CDMX<br/>HTML · CSS · JS<br/><a href="https://villaralan11.github.io/autopro-service/">visitar ↗</a></sub>
+      <sub>Taller mecánico · CDMX<br/>HTML · CSS · JS<br/><a href="https://autopro-service-six.vercel.app">visitar ↗</a></sub>
     </td>
     <td width="25%" align="center" valign="top">
-      <a href="https://malphine-lab.vercel.app">
-        <img src="https://raw.githubusercontent.com/villaralan11/malphine-lab/master/previews/desktop-hero.png" alt="Malphine Lab — Estudio web" width="100%"/>
+      <a href="https://nachos-tours-cancun.vercel.app">
+        <img src="https://raw.githubusercontent.com/villaralan11/villaralan11/main/assets/demos/nachos.jpg" alt="Nachos Tours Cancún — tours y experiencias" width="100%"/>
       </a>
-      <br/><b>Malphine Lab</b><br/>
-      <sub>Estudio web · Portfolio<br/>HTML · CSS · JS · Video<br/><a href="https://malphine-lab.vercel.app">visitar ↗</a></sub>
+      <br/><b>Nachos Tours Cancún</b><br/>
+      <sub>Turismo · Cancún<br/>HTML · CSS · JS<br/><a href="https://nachos-tours-cancun.vercel.app">visitar ↗</a></sub>
     </td>
   </tr>
 </table>
@@ -202,14 +202,14 @@ Sitios **rápidos, claros y listos para vender**: una sola página bien contada,
 
 | Proyecto | Qué resuelve | Stack | Estado |
 |:---|:---|:---|:---|
-| **[Malphine Lab](https://github.com/villaralan11/malphine-lab)** | Estudio de páginas web: sitio v3 con hero inmersivo, video ambiental, tilt 3D, FAQ acordeón, formulario glass | `HTML` `CSS` `JS` `Vercel` | **Live** ↗ |
-| **[Estudia AI](https://github.com/villaralan11/estudia-ai)** | App tipo NotebookLM: RAG con pgvector, cuestionarios con IA, auth y RLS en Supabase | `React` `Express` `Supabase` `NVIDIA NIM` | **Live** ↗ |
-| **[Café Origen](https://github.com/villaralan11/cafe-origen)** | Landing de cafetería artesanal: hero parallax, menú 6 items, galería, testimonios, mapa | `HTML` `CSS` `JS` | **Live** ↗ |
-| **[Dental Sonrisa](https://github.com/villaralan11/dental-sonrisa)** | Clínica dental: carrusel antes/después, formulario validado, FAQ, mapa, WhatsApp float | `HTML` `CSS` `JS` | **Live** ↗ |
-| **[AutoPro Service](https://github.com/villaralan11/autopro-service)** | Taller mecánico: 8 servicios, timeline 4 pasos, tabla horarios, cotización 7 campos | `HTML` `CSS` `JS` | **Live** ↗ |
+| **[Malphine Lab](https://github.com/villaralan11/malphine-lab)** | Estudio de páginas web: sitio v3 con hero inmersivo, video ambiental, tilt 3D, FAQ acordeón, formulario glass | `HTML` `CSS` `JS` `Vercel` | [**Live ↗**](https://malphine-lab.vercel.app) |
+| **[Estudia AI](https://github.com/villaralan11/estudia-ai)** | App tipo NotebookLM: RAG con pgvector, cuestionarios con IA, auth y RLS en Supabase | `React` `Express` `Supabase` `NVIDIA NIM` | [**Live ↗**](https://estudia-ai-amber.vercel.app) |
+| **[Café Origen](https://github.com/villaralan11/cafe-origen)** | Landing de cafetería artesanal: hero parallax, menú 6 items, galería, testimonios, mapa | `HTML` `CSS` `JS` | [**Live ↗**](https://cafe-origen-nine.vercel.app) |
+| **[Dental Sonrisa](https://github.com/villaralan11/dental-sonrisa)** | Clínica dental: carrusel antes/después, formulario validado, FAQ, mapa, WhatsApp float | `HTML` `CSS` `JS` | [**Live ↗**](https://dental-sonrisa.vercel.app) |
+| **[AutoPro Service](https://github.com/villaralan11/autopro-service)** | Taller mecánico: 8 servicios, timeline 4 pasos, tabla horarios, cotización 7 campos | `HTML` `CSS` `JS` | [**Live ↗**](https://autopro-service-six.vercel.app) |
 | **[SCARI](https://github.com/villaralan11/scari)** | Contenedor que clasifica residuos con visión artificial y los separa solo | `ESP32-S3` `ESP32-CAM` `Groq` `C++` | **Completado** |
-| **[CECyT-3-Lab](https://github.com/villaralan11/CECyT-3-Lab)** | Laboratorio virtual Física/Química/Inglés con falla productiva, 38 tests, WCAG AA | `Next.js` `React` `TS` `Prisma` | **Live** ↗ |
-| **[LimpiaMX](https://github.com/villaralan11/limpiamx)** | Marketplace de servicios de limpieza con perfiles y solicitudes | `Next.js` `TS` `Firebase` | **Live** ↗ |
+| **[CECyT-3-Lab](https://github.com/villaralan11/CECyT-3-Lab)** | Laboratorio virtual Física/Química/Inglés con falla productiva, 38 tests, WCAG AA | `Next.js` `React` `TS` `Prisma` | [**Live ↗**](https://cecyt3-lab.vercel.app) |
+| **[LimpiaMX](https://github.com/villaralan11/limpiamx)** | Marketplace de servicios de limpieza con perfiles y solicitudes | `Next.js` `TS` `Firebase` | [**Live ↗**](https://limpiamx.vercel.app) |
 | **[iOS Rosemary](https://github.com/villaralan11/iOS-Rosemary)** | Launcher estilo iOS para Android con SpringBoard y Dynamic Island | `Kotlin` `Compose` | **En curso** |
 
 <details>
