@@ -1,14 +1,15 @@
 # Mi portafolio
 
-Esta es mi página personal. Aquí comparto un poco sobre mí, mis habilidades y algunos proyectos en los que he trabajado.
+Página personal de Alan Antonio Molina Villar: perfil, habilidades, proyectos destacados, formación y contacto.
 
 ## Cómo verlo
 
-Abre el archivo `index.html` o visita le link: https://mi-portafolio-phi-six.vercel.app/ en tu navegador. No hace falta instalar nada.
+Abre el archivo `index.html` o visita https://mi-portafolio-phi-six.vercel.app/ en tu navegador. No hace falta instalar nada.
 
 ## Qué incluye
 
-- Un diseño que se adapta a celulares y computadoras.
-- Un botón para cambiar entre tema claro y oscuro.
-- Secciones sobre mí, mis proyectos, mi formación y contacto.
-- Un formulario que revisa los datos, pero todavía no envía mensajes.
+- Diseño adaptable a celulares, tabletas y computadoras.
+- Tema claro y oscuro (se guarda la preferencia en el navegador).
+- Secciones de perfil, habilidades, proyectos, formación y contacto.
+- Proyectos con enlaces directos a demo y código.
+- Formulario de contacto que valida los datos y abre el cliente de correo con el mensaje listo para enviar a `villaralan11@gmail.com`.
